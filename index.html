@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varieties Restaurant, Lumley</title>
+  <meta name="description" content="Varieties Restaurant, 1 Regent Road, Lumley. Your cravings on a budget.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/ending.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="logo" href="#top"><img src="images/logo.png" alt="Varieties, your cravings on a budget"></a>
+    <p class="status" id="status"></p>
+    <a class="btn btn-small" href="https://wa.me/23277702200?text=Hello%20Varieties%2C%20I%20would%20like%20to%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+  </header>
+
+  <main class="hero" id="top">
+    <section class="intro">
+      <h1>Your cravings on a budget</h1>
+      <p class="lede">Attiekeh, fried rice, grills and big boy platters, cooked at 1 Regent Road, Lumley.</p>
+      <div class="actions">
+        <a class="btn magnetic" href="https://wa.me/23277702200?text=Hello%20Varieties%2C%20I%20would%20like%20to%20order." target="_blank" rel="noopener">WhatsApp 077 702200</a>
+        <a class="btn btn-line magnetic" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=Varieties+Restaurant+1+Regent+Road+Lumley+Freetown">Get directions</a>
+      </div>
+
+      <div class="pick" aria-live="polite">
+        <h2 id="pickName"></h2>
+        <p class="price" id="pickPrice"></p>
+        <a class="see" id="pickLink" href="#menu">See all options and prices</a>
+      </div>
+    </section>
+
+    <section class="stage" aria-label="Food wheel. Drag it, or choose a dish.">
+      <div class="pointer" aria-hidden="true"></div>
+      <div class="wheel" id="wheel">
+        <div class="disc" id="disc">
+          <img src="images/wheel.png" alt="" draggable="false">
+          <svg id="slices" viewBox="-100 -100 200 200"></svg>
+        </div>
+        <button class="hub" id="hub" type="button" aria-label="Show platters">
+          <img src="images/plate.png" alt="" draggable="false">
+        </button>
+      </div>
+      <nav class="chips" id="chips" aria-label="Food categories"></nav>
+    </section>
+  </main>
+
+  <section class="menu" id="menu">
+    <h2>The full menu</h2>
+    <p>Prices are in Leones. A plus sign means "and above".</p>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Search: goat, pizza, juice" aria-label="Search the menu">
+      <nav class="tabs" id="tabs" aria-label="Menu categories"></nav>
+    </div>
+    <div id="list"></div>
+    <p class="none" id="none" hidden>Nothing matches that. Try "chicken" or "rice".</p>
+  </section>
+
+  <section class="end-ready">
+    <h2>Ready to eat? <span>Your favorite meal is just a message away</span></h2>
+    <a class="btn" href="https://wa.me/23277702200?text=Hello%20Varieties%2C%20I%20would%20like%20to%20order." target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+  </section>
+
+  <section class="end-find" id="find">
+    <h2>Find us</h2>
+    <p>We're looking forward to serving you</p>
+
+    <div class="end-cards">
+      <article class="end-card">
+        <div class="end-plate" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        </div>
+        <h3>Visit us</h3>
+        <div class="end-body">
+          <p>1 Regent Road, Lumley,<br>Freetown, Sierra Leone</p>
+        </div>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Varieties+Restaurant+1+Regent+Road+Lumley+Freetown" target="_blank" rel="noopener">Get directions</a>
+      </article>
+
+      <article class="end-card">
+        <div class="end-plate" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        </div>
+        <h3>Call us</h3>
+        <div class="end-body">
+          <a class="end-num" href="tel:+23277702200">077 702200</a>
+          <a class="end-num" href="tel:+23272702200">072 702200</a>
+        </div>
+        <a class="btn" href="tel:+23277702200">Call now</a>
+      </article>
+
+      <article class="end-card">
+        <div class="end-plate" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </div>
+        <h3>Opening hours</h3>
+        <div class="end-body">
+          <ul class="end-hours">
+            <li id="endWeek"><b>Monday to Saturday</b>9 AM to 12 AM</li>
+            <li id="endSunday"><b>Sunday</b>1 PM to 12 AM</li>
+          </ul>
+        </div>
+        <p class="end-now" id="endNow"></p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="end-footer">
+    <p class="end-name">Varieties Restaurant</p>
+    <p class="end-theme">Your cravings on a budget</p>
+    <address class="end-address">1 Regent Road, Lumley, Freetown, Sierra Leone</address>
+    <p class="end-copy">&copy; 2026 Varieties Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js" onerror="document.body.insertAdjacentHTML('afterbegin', '<p class=error>js/script.js was not found. Put script.js inside the js folder.</p>')"></script>
+  <script>
+    // Highlights today's opening hours (Freetown time)
+    (function () {
+      function endHours() {
+        var now = new Date();
+        var sunday = now.getUTCDay() === 0;
+        var open = now.getUTCHours() >= (sunday ? 13 : 9);
+        document.getElementById("endSunday").classList.toggle("today", sunday);
+        document.getElementById("endWeek").classList.toggle("today", !sunday);
+        document.getElementById("endNow").textContent =
+          open ? "We are open now" : "Closed now, opens " + (sunday ? "1 PM" : "9 AM");
+      }
+      endHours();
+      setInterval(endHours, 60000);
+    })();
+  </script>
+</body>
+</html>
